@@ -1,0 +1,4 @@
+test,input,output,nblocks,min_x,min_y,min_z,max_x,max_y,max_z,size_x,size_y,size_z,volume,nprocs,total_mpi_s
+no-pml,/gpfs/scratch/aimran/wither_app/input/test-1t.in,/gpfs/scratch/aimran/wither_app/output/test-1t.out,2,-20.0,0.0,-20.0,30.0,20.0,20.0,50.0,20.0,40.0,40000.0,5120,1758.734318
+2km-pml,/gpfs/scratch/aimran/wither_app/input/test-1tp.in,/gpfs/scratch/aimran/wither_app/output/test-1tp.out,2,-20.0,0.0,-20.0,30.0,20.0,20.0,50.0,20.0,40.0,40000.0,5120,3056.196801
+reference,/gpfs/scratch/aimran/wither_app/input/test-1tr.in,/gpfs/scratch/aimran/wither_app/output/test-1tr.out,2,-40.0,0.0,-40.0,50.0,40.0,40.0,90.0,40.0,80.0,288000.0,5120,8326.095302
